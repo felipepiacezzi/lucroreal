@@ -1,0 +1,20 @@
+# 1. entrar na pasta do projeto
+cd caminho/da/pasta/lucro-real
+
+# 2. iniciar o git
+git init
+
+# 3. adicionar todos os arquivos
+git add .
+
+# 4. criar o primeiro commit
+git commit -m "Primeira versão do Lucro Real"
+
+# 5. definir a branch principal como main
+git branch -M main
+
+# 6. conectar ao repositório do GitHub (troque SEU_USUARIO)
+git remote add origin https://github.com/SEU_USUARIO/lucro-real.git
+
+# 7. enviar os arquivos pro GitHub
+git push -u origin main
